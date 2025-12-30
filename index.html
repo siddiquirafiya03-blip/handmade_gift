@@ -1,0 +1,744 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Pallet Joy — Handcrafted Home &amp; Decor</title>
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css" />
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <!-- Rotating Announcement Bar -->
+  <div class="announcement-bar">
+    <div class="announcement-content">
+      <span class="announcement-item active">🎉 Free shipping on orders over ₹2,000</span>
+      <span class="announcement-item">🌱 Plant a tree with every purchase</span>
+      <span class="announcement-item">✨ New collection just dropped!</span>
+      <span class="announcement-item">💚 100% sustainable &amp; eco-friendly</span>
+    </div>
+  </div>
+
+  <!-- Top Bar -->
+  <div class="topbar">
+    <div class="left">
+      <a href="#"><i class="fa-solid fa-phone"></i> +91 1800-PALLET</a>
+      <a href="#"><i class="fa-solid fa-envelope"></i> support@palletjoy.com</a>
+    </div>
+    <div class="right">
+      <a href="#"><i class="fa-solid fa-headset"></i> Help &amp; Support</a>
+      <a href="#"><i class="fa-solid fa-truck"></i> Track Order</a>
+    </div>
+  </div>
+
+  <!-- Header / Navbar -->
+  <header class="navbar">
+    <div class="brand">
+      <div class="logo-wrapper">
+        <i class="fa-solid fa-palette"></i>
+      </div>
+      <div>
+        <h1>Pallet Joy</h1>
+        <small class="brand-tagline">Handcrafted with Love</small>
+      </div>
+    </div>
+
+    <nav class="main-nav">
+      <a href="#" class="nav-link">Home</a>
+      <a href="#products" class="nav-link">Shop</a>
+      <a href="#about" class="nav-link">About</a>
+      <a href="#testimonials" class="nav-link">Reviews</a>
+      <a href="#contact" class="nav-link">Contact</a>
+    </nav>
+
+    <div class="searchbar">
+      <i class="fa-solid fa-magnifying-glass search-icon"></i>
+      <input id="searchInput" placeholder="Search handmade furniture, art, pottery..." />
+      <button id="searchBtn"><i class="fa-solid fa-search"></i></button>
+      <div id="searchSuggestions" class="search-suggestions"></div>
+    </div>
+
+    <div class="nav-actions">
+      <button class="icon-btn" id="wishlistBtn" title="Wishlist">
+        <i class="fa-regular fa-heart"></i>
+        <span class="badge-count" id="wishlistCount">0</span>
+      </button>
+      <button class="icon-btn" id="cartBtn" title="Cart">
+        <i class="fa-solid fa-cart-shopping"></i>
+        <span class="badge-count" id="cartCount">0</span>
+      </button>
+      <button class="icon-btn" id="menuBtn" title="Menu">
+        <i class="fa-solid fa-bars"></i>
+      </button>
+    </div>
+  </header>
+
+  <!-- Mobile Bottom Nav -->
+  <nav class="mobile-bottom-nav">
+    <a href="#" class="bottom-nav-item">
+      <i class="fa-solid fa-home"></i>
+      <span>Home</span>
+    </a>
+    <a href="#products" class="bottom-nav-item">
+      <i class="fa-solid fa-search"></i>
+      <span>Search</span>
+    </a>
+    <a href="#" class="bottom-nav-item" id="cartBtnMobile">
+      <i class="fa-solid fa-cart-shopping"></i>
+      <span>Cart</span>
+    </a>
+    <a href="#" class="bottom-nav-item" id="wishlistBtnMobile">
+      <i class="fa-regular fa-heart"></i>
+      <span>Wishlist</span>
+    </a>
+    <a href="#" class="bottom-nav-item">
+      <i class="fa-solid fa-user"></i>
+      <span>Account</span>
+    </a>
+  </nav>
+
+  <!-- Main Container -->
+  <main class="container">
+    <!-- Hero Section -->
+    <section class="hero">
+      <div class="hero-content">
+        <div class="hero-badge">
+          <i class="fa-solid fa-star"></i>
+          <span>Rated 4.9/5 by 2,500+ customers</span>
+        </div>
+        <h2>Handmade Home Decor<br>Crafted with Love</h2>
+        <p>Discover unique furniture, pottery, sculptures and gift pieces — sustainable, hand-painted and locally crafted by talented artisans.</p>
+        <div class="hero-cta">
+          <button class="btn-primary" onclick="scrollToProducts()">
+            <span>Shop Collections</span>
+            <i class="fa-solid fa-arrow-right"></i>
+          </button>
+          <button class="btn-ghost" onclick="scrollToSection('about')">
+            <span>Our Story</span>
+            <i class="fa-solid fa-book-open"></i>
+          </button>
+        </div>
+
+        <!-- Trust Badges -->
+        <div class="trust-badges">
+          <div class="trust-badge">
+            <i class="fa-solid fa-truck-fast"></i>
+            <span>Free Shipping</span>
+          </div>
+          <div class="trust-badge">
+            <i class="fa-solid fa-shield-halved"></i>
+            <span>Secure Payment</span>
+          </div>
+          <div class="trust-badge">
+            <i class="fa-solid fa-rotate-left"></i>
+            <span>Easy Returns</span>
+          </div>
+          <div class="trust-badge">
+            <i class="fa-solid fa-leaf"></i>
+            <span>Eco-Friendly</span>
+          </div>
+        </div>
+      </div>
+
+      <div class="hero-image">
+        <div class="hero-image-card">
+          <img src="https://images.unsplash.com/photo-1618220179428-22790b461013?w=800" alt="Handcrafted furniture">
+          <div class="floating-card floating-1">
+            <i class="fa-solid fa-users"></i>
+            <div>
+              <strong>2,500+</strong>
+              <small>Artisans</small>
+            </div>
+          </div>
+          <div class="floating-card floating-2">
+            <i class="fa-solid fa-heart"></i>
+            <div>
+              <strong>50,000+</strong>
+              <small>Happy Customers</small>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Category Quick Links -->
+    <section class="categories-section">
+      <div class="section-header">
+        <h3>Browse by Category</h3>
+        <a href="#" class="view-all">View All <i class="fa-solid fa-arrow-right"></i></a>
+      </div>
+      <div class="categories-grid">
+        <div class="category-card" data-category="crates">
+          <div class="category-icon">
+            <i class="fa-solid fa-box-open"></i>
+          </div>
+          <h4>Crates &amp; Storage</h4>
+          <p>45 items</p>
+        </div>
+        <div class="category-card" data-category="furniture">
+          <div class="category-icon">
+            <i class="fa-solid fa-chair"></i>
+          </div>
+          <h4>Shelves &amp; Furniture</h4>
+          <p>67 items</p>
+        </div>
+        <div class="category-card" data-category="pottery">
+          <div class="category-icon">
+            <i class="fa-solid fa-mug-saucer"></i>
+          </div>
+          <h4>Pottery &amp; Ceramics</h4>
+          <p>123 items</p>
+        </div>
+        <div class="category-card" data-category="art">
+          <div class="category-icon">
+            <i class="fa-solid fa-palette"></i>
+          </div>
+          <h4>Wall Art</h4>
+          <p>89 items</p>
+        </div>
+        <div class="category-card" data-category="planters">
+          <div class="category-icon">
+            <i class="fa-solid fa-leaf"></i>
+          </div>
+          <h4>Planters &amp; Pots</h4>
+          <p>102 items</p>
+        </div>
+        <div class="category-card" data-category="textiles">
+          <div class="category-icon">
+            <i class="fa-solid fa-feather"></i>
+          </div>
+          <h4>Textiles &amp; Fabrics</h4>
+          <p>56 items</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- Products Section -->
+    <div id="products" class="layout">
+      <!-- Sidebar Filters -->
+      <aside class="sidebar">
+        <div class="filter-header">
+          <h3><i class="fa-solid fa-filter"></i> Filters</h3>
+          <button class="btn-text" id="clearFilters">Clear All</button>
+        </div>
+
+        <div class="filter-group">
+          <h4>Product Type</h4>
+          <div class="checkbox-list">
+            <label class="checkbox-label">
+              <input type="checkbox" data-filter="handmade" checked>
+              <span>Handmade</span>
+            </label>
+            <label class="checkbox-label">
+              <input type="checkbox" data-filter="sustainable">
+              <span>Sustainable</span>
+            </label>
+            <label class="checkbox-label">
+              <input type="checkbox" data-filter="limited">
+              <span>Limited Edition</span>
+            </label>
+            <label class="checkbox-label">
+              <input type="checkbox" data-filter="sale">
+              <span>On Sale</span>
+            </label>
+          </div>
+        </div>
+
+        <div class="filter-group">
+          <h4>Price Range</h4>
+          <div class="price-range">
+            <input id="minPrice" type="number" placeholder="Min" min="0">
+            <span>—</span>
+            <input id="maxPrice" type="number" placeholder="Max" min="0">
+          </div>
+          <div class="price-slider">
+            <input type="range" id="priceSlider" min="0" max="100" value="100">
+          </div>
+        </div>
+
+        <div class="filter-group">
+          <h4>Material</h4>
+          <div class="checkbox-list">
+            <label class="checkbox-label">
+              <input type="checkbox" data-material="wood" checked>
+              <span>Wood</span>
+            </label>
+            <label class="checkbox-label">
+              <input type="checkbox" data-material="ceramic">
+              <span>Ceramic</span>
+            </label>
+            <label class="checkbox-label">
+              <input type="checkbox" data-material="bamboo">
+              <span>Bamboo</span>
+            </label>
+          </div>
+        </div>
+
+        <div class="filter-group">
+          <h4>Rating</h4>
+          <div class="checkbox-list">
+            <label class="checkbox-label">
+              <input type="checkbox" data-rating="4">
+              <span><i class="fa-solid fa-star"></i> 4+ Stars</span>
+            </label>
+            <label class="checkbox-label">
+              <input type="checkbox" data-rating="4.5">
+              <span><i class="fa-solid fa-star"></i> 4.5+ Stars</span>
+            </label>
+          </div>
+        </div>
+
+        <button class="btn-primary btn-full" id="applyFilters">
+          <i class="fa-solid fa-check"></i> Apply Filters
+        </button>
+      </aside>
+
+      <!-- Products Grid -->
+      <section class="products-section">
+        <div class="toolbar">
+          <div class="toolbar-left">
+            <span class="result-text">Showing <strong id="resultCount">12</strong> results</span>
+          </div>
+          <div class="toolbar-right">
+            <label>Sort by:</label>
+            <select id="sortSelect" class="sort-select">
+              <option value="popular">Most Popular</option>
+              <option value="new">Newest First</option>
+              <option value="price-asc">Price: Low to High</option>
+              <option value="price-desc">Price: High to Low</option>
+              <option value="rating">Highest Rated</option>
+            </select>
+            <div class="view-toggle">
+              <button class="view-btn active" data-view="grid">
+                <i class="fa-solid fa-grid"></i>
+              </button>
+              <button class="view-btn" data-view="list">
+                <i class="fa-solid fa-list"></i>
+              </button>
+            </div>
+          </div>
+        </div>
+
+        <div id="productGrid" class="product-grid">
+          <!-- Products injected by JS -->
+        </div>
+      </section>
+    </div>
+
+    <!-- How It Works -->
+    <section class="section how-it-works" id="how-it-works">
+      <div class="section-header centered">
+        <span class="section-badge">Process</span>
+        <h3>How It Works</h3>
+        <p>From artisan to your home in 4 simple steps</p>
+      </div>
+      <div class="steps-grid">
+        <div class="step-card">
+          <div class="step-number">1</div>
+          <div class="step-icon">
+            <i class="fa-solid fa-search"></i>
+          </div>
+          <h4>Browse Collection</h4>
+          <p>Explore our curated selection of handcrafted items</p>
+        </div>
+        <div class="step-connector"></div>
+        <div class="step-card">
+          <div class="step-number">2</div>
+          <div class="step-icon">
+            <i class="fa-solid fa-user"></i>
+          </div>
+          <h4>Meet the Artisan</h4>
+          <p>Learn about the creator behind each piece</p>
+        </div>
+        <div class="step-connector"></div>
+        <div class="step-card">
+          <div class="step-number">3</div>
+          <div class="step-icon">
+            <i class="fa-solid fa-lock"></i>
+          </div>
+          <h4>Secure Checkout</h4>
+          <p>Safe payment with eco-friendly packaging</p>
+        </div>
+        <div class="step-connector"></div>
+        <div class="step-card">
+          <div class="step-number">4</div>
+          <div class="step-icon">
+            <i class="fa-solid fa-heart"></i>
+          </div>
+          <h4>Enjoy &amp; Share</h4>
+          <p>Love your piece and share your story</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- Impact Stats -->
+    <section class="section impact-section">
+      <div class="section-header centered">
+        <span class="section-badge">Impact</span>
+        <h3>Making a Difference Together</h3>
+        <p>Every purchase supports artisans and our planet</p>
+      </div>
+      <div class="stats-grid">
+        <div class="stat-card">
+          <div class="stat-icon">
+            <i class="fa-solid fa-users"></i>
+          </div>
+          <div class="stat-number" data-target="2500">0</div>
+          <div class="stat-label">Artisans Supported</div>
+        </div>
+        <div class="stat-card">
+          <div class="stat-icon">
+            <i class="fa-solid fa-tree"></i>
+          </div>
+          <div class="stat-number" data-target="15000">0</div>
+          <div class="stat-label">Trees Planted</div>
+        </div>
+        <div class="stat-card">
+          <div class="stat-icon">
+            <i class="fa-solid fa-smile"></i>
+          </div>
+          <div class="stat-number" data-target="50000">0</div>
+          <div class="stat-label">Happy Customers</div>
+        </div>
+        <div class="stat-card">
+          <div class="stat-icon">
+            <i class="fa-solid fa-leaf"></i>
+          </div>
+          <div class="stat-number" data-target="100">0</div>
+          <div class="stat-label">% Sustainable</div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Testimonials -->
+    <section class="section testimonials-section" id="testimonials">
+      <div class="section-header">
+        <span class="section-badge">Reviews</span>
+        <h3>Customer Stories</h3>
+        <p>Hear from our happy customers</p>
+      </div>
+      <div class="testimonials-grid">
+        <div class="testimonial-card">
+          <div class="testimonial-header">
+            <div class="avatar">AP</div>
+            <div class="testimonial-info">
+              <strong>Aisha Patel</strong>
+              <span>Mumbai</span>
+            </div>
+            <div class="testimonial-rating">
+              <i class="fa-solid fa-star"></i>
+              <i class="fa-solid fa-star"></i>
+              <i class="fa-solid fa-star"></i>
+              <i class="fa-solid fa-star"></i>
+              <i class="fa-solid fa-star"></i>
+            </div>
+          </div>
+          <p>"Beautiful craftsmanship! My coffee table is the conversation starter of our living room. The quality exceeded my expectations."</p>
+          <div class="testimonial-footer">
+            <i class="fa-solid fa-quote-right"></i>
+          </div>
+        </div>
+        <div class="testimonial-card">
+          <div class="testimonial-header">
+            <div class="avatar">RS</div>
+            <div class="testimonial-info">
+              <strong>Rohit Sharma</strong>
+              <span>Bangalore</span>
+            </div>
+            <div class="testimonial-rating">
+              <i class="fa-solid fa-star"></i>
+              <i class="fa-solid fa-star"></i>
+              <i class="fa-solid fa-star"></i>
+              <i class="fa-solid fa-star"></i>
+              <i class="fa-solid fa-star"></i>
+            </div>
+          </div>
+          <p>"Quick delivery and the packaging was incredibly eco-friendly. Love supporting sustainable businesses. Highly recommend!"</p>
+          <div class="testimonial-footer">
+            <i class="fa-solid fa-quote-right"></i>
+          </div>
+        </div>
+        <div class="testimonial-card">
+          <div class="testimonial-header">
+            <div class="avatar">MR</div>
+            <div class="testimonial-info">
+              <strong>Maya Reddy</strong>
+              <span>Hyderabad</span>
+            </div>
+            <div class="testimonial-rating">
+              <i class="fa-solid fa-star"></i>
+              <i class="fa-solid fa-star"></i>
+              <i class="fa-solid fa-star"></i>
+              <i class="fa-solid fa-star"></i>
+              <i class="fa-solid fa-star"></i>
+            </div>
+          </div>
+          <p>"Amazing variety of unique pieces. Found the perfect showpiece for my office. The artisans are truly talented!"</p>
+          <div class="testimonial-footer">
+            <i class="fa-solid fa-quote-right"></i>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Newsletter & About -->
+    <section class="section newsletter-section" id="about">
+      <div class="newsletter-grid">
+        <div class="newsletter-content">
+          <span class="section-badge">About Us</span>
+          <h3>About Pallet Joy</h3>
+          <p>Pallet Joy partners with local artisans to bring you ethically made, handcrafted decor. Each piece is hand-finished, numbered, and comes with a story of its maker.</p>
+          <div class="features-list">
+            <div class="feature-item">
+              <i class="fa-solid fa-check-circle"></i>
+              <span>100% Handcrafted</span>
+            </div>
+            <div class="feature-item">
+              <i class="fa-solid fa-check-circle"></i>
+              <span>Sustainable Materials</span>
+            </div>
+            <div class="feature-item">
+              <i class="fa-solid fa-check-circle"></i>
+              <span>Fair Trade Certified</span>
+            </div>
+            <div class="feature-item">
+              <i class="fa-solid fa-check-circle"></i>
+              <span>Eco-Friendly Packaging</span>
+            </div>
+          </div>
+        </div>
+        <div class="newsletter-form">
+          <h4>Join Our Newsletter</h4>
+          <p>Get exclusive offers and updates on new collections</p>
+          <form id="newsletterForm">
+            <div class="input-group">
+              <i class="fa-solid fa-envelope"></i>
+              <input type="email" id="newsletterEmail" placeholder="Enter your email" required>
+            </div>
+            <button type="submit" class="btn-primary btn-full">
+              <span>Subscribe</span>
+              <i class="fa-solid fa-paper-plane"></i>
+            </button>
+          </form>
+          <small class="newsletter-note">We respect your privacy. Unsubscribe anytime.</small>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- Footer -->
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div class="footer-col">
+          <div class="footer-brand">
+            <div class="logo-wrapper">
+              <i class="fa-solid fa-palette"></i>
+            </div>
+            <h4>Pallet Joy</h4>
+          </div>
+          <p>Handmade home decor &amp; furniture crafted with love by talented artisans.</p>
+          <div class="social-links">
+            <a href="#" aria-label="Facebook"><i class="fa-brands fa-facebook"></i></a>
+            <a href="#" aria-label="Instagram"><i class="fa-brands fa-instagram"></i></a>
+            <a href="#" aria-label="Pinterest"><i class="fa-brands fa-pinterest"></i></a>
+            <a href="#" aria-label="Twitter"><i class="fa-brands fa-twitter"></i></a>
+          </div>
+        </div>
+        <div class="footer-col">
+          <h4>Shop</h4>
+          <ul>
+            <li><a href="#">Crates &amp; Storage</a></li>
+            <li><a href="#">Shelves &amp; Furniture</a></li>
+            <li><a href="#">Pottery &amp; Ceramics</a></li>
+            <li><a href="#">Wall Art</a></li>
+            <li><a href="#">Planters &amp; Pots</a></li>
+          </ul>
+        </div>
+        <div class="footer-col">
+          <h4>Support</h4>
+          <ul>
+            <li><a href="#">Help Center</a></li>
+            <li><a href="#">Track Order</a></li>
+            <li><a href="#">Shipping Info</a></li>
+            <li><a href="#">Returns Policy</a></li>
+            <li><a href="#">Size Guide</a></li>
+          </ul>
+        </div>
+        <div class="footer-col">
+          <h4>Contact</h4>
+          <ul class="contact-info">
+            <li><i class="fa-solid fa-phone"></i> +91 1800-PALLET</li>
+            <li><i class="fa-solid fa-envelope"></i> support@palletjoy.com</li>
+            <li><i class="fa-solid fa-location-dot"></i> Mumbai, India</li>
+          </ul>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <div class="payment-methods">
+          <i class="fa-brands fa-cc-visa"></i>
+          <i class="fa-brands fa-cc-mastercard"></i>
+          <i class="fa-brands fa-cc-paypal"></i>
+          <i class="fa-brands fa-cc-apple-pay"></i>
+          <i class="fa-brands fa-google-pay"></i>
+        </div>
+        <p>&copy; 2025 Pallet Joy. All rights reserved.</p>
+        <div class="footer-links">
+          <a href="#">Privacy Policy</a>
+          <a href="#">Terms of Service</a>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Back to Top Button -->
+  <button class="back-to-top" id="backToTop" aria-label="Back to top">
+    <i class="fa-solid fa-arrow-up"></i>
+  </button>
+
+  <!-- Product Modal -->
+  <div id="modal" class="modal">
+    <div class="modal-overlay" onclick="closeModal()"></div>
+    <div class="modal-content">
+      <button class="modal-close" onclick="closeModal()" aria-label="Close">
+        <i class="fa-solid fa-times"></i>
+      </button>
+      <div class="modal-grid">
+        <div class="modal-left">
+          <div class="modal-image-main">
+            <img id="modalImg" src="" alt="">
+            <div class="modal-badges" id="modalBadges"></div>
+          </div>
+        </div>
+        <div class="modal-right">
+          <div class="modal-header">
+            <h3 id="modalTitle"></h3>
+            <button class="wishlist-btn" onclick="toggleWishlist(event)">
+              <i class="fa-regular fa-heart"></i>
+            </button>
+          </div>
+          <div class="modal-rating" id="modalRating"></div>
+          <p id="modalDesc" class="modal-desc"></p>
+          <div class="modal-price-row">
+            <div class="price-group">
+              <span class="current-price" id="modalPrice"></span>
+              <span class="original-price" id="modalOriginalPrice"></span>
+            </div>
+            <span class="stock-badge" id="modalStock"></span>
+          </div>
+          <div class="modal-divider"></div>
+          <div class="modal-actions">
+            <div class="quantity-selector">
+              <button class="qty-btn" onclick="changeModalQty(-1)">
+                <i class="fa-solid fa-minus"></i>
+              </button>
+              <input type="number" id="modalQty" value="1" min="1" readonly>
+              <button class="qty-btn" onclick="changeModalQty(1)">
+                <i class="fa-solid fa-plus"></i>
+              </button>
+            </div>
+            <button class="btn-primary btn-full" id="modalAddCart">
+              <i class="fa-solid fa-cart-plus"></i>
+              <span>Add to Cart</span>
+            </button>
+          </div>
+          <div class="modal-features">
+            <div class="feature-badge">
+              <i class="fa-solid fa-truck"></i>
+              <span>Free Shipping</span>
+            </div>
+            <div class="feature-badge">
+              <i class="fa-solid fa-rotate-left"></i>
+              <span>30-Day Returns</span>
+            </div>
+            <div class="feature-badge">
+              <i class="fa-solid fa-shield-halved"></i>
+              <span>Secure Payment</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- Cart Drawer -->
+  <div id="cartDrawer" class="cart-drawer">
+    <div class="cart-header">
+      <h3><i class="fa-solid fa-cart-shopping"></i> Your Cart</h3>
+      <button class="close-btn" id="closeCart" aria-label="Close cart">
+        <i class="fa-solid fa-times"></i>
+      </button>
+    </div>
+    
+    <!-- Free Shipping Progress -->
+    <div class="shipping-progress">
+      <div class="shipping-text">
+        <span id="shippingMessage">Add ₹2,000 more for free shipping!</span>
+      </div>
+      <div class="progress-bar">
+        <div class="progress-fill" id="shippingProgress"></div>
+      </div>
+    </div>
+
+    <div id="cartItems" class="cart-items"></div>
+
+    <!-- Promo Code -->
+    <div class="promo-section">
+      <div class="input-group">
+        <input type="text" id="promoCode" placeholder="Enter promo code">
+        <button class="btn-ghost btn-sm" id="applyPromo">Apply</button>
+      </div>
+    </div>
+
+    <!-- Cart Summary -->
+    <div class="cart-summary">
+      <div class="summary-row">
+        <span>Subtotal</span>
+        <span id="cartSubtotal">₹0.00</span>
+      </div>
+      <div class="summary-row">
+        <span>Shipping</span>
+        <span id="cartShipping">₹0.00</span>
+      </div>
+      <div class="summary-row discount" id="discountRow" style="display:none">
+        <span>Discount</span>
+        <span id="cartDiscount">-₹0.00</span>
+      </div>
+      <div class="summary-divider"></div>
+      <div class="summary-row total">
+        <strong>Total</strong>
+        <strong id="cartTotal">₹0.00</strong>
+      </div>
+    </div>
+
+    <div class="cart-actions">
+      <button class="btn-primary btn-full" onclick="checkout()">
+        <i class="fa-solid fa-lock"></i>
+        <span>Secure Checkout</span>
+      </button>
+      <button class="btn-ghost btn-full" id="continueShopping">Continue Shopping</button>
+    </div>
+  </div>
+
+  <!-- Notification Toast -->
+  <div id="toast" class="toast">
+    <div class="toast-content">
+      <i class="toast-icon"></i>
+      <span class="toast-message"></span>
+    </div>
+  </div>
+
+  <!-- Social Proof Notification -->
+  <div id="socialProof" class="social-proof">
+    <div class="social-proof-content">
+      <i class="fa-solid fa-check-circle"></i>
+      <div>
+        <strong id="socialProofName"></strong>
+        <span id="socialProofAction"></span>
+      </div>
+    </div>
+  </div>
+
+  <script src="app.js"></script>
+</body>
+</html>
